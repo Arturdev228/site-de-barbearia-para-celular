@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Barbearia Pro</title>
+
+  <!-- MOBILE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>💈 Barbearia Pro</h1>
+</header>
+
+<section class="section">
+
+  <select id="servico">
+    <option value="">Serviço</option>
+    <option>Corte</option>
+    <option>Corte + Barba</option>
+    <option>Corte + Sobrancelha</option>
+    <option>Combo Completo</option>
+  </select>
+
+  <select id="barbeiro"></select>
+
+  <input type="date" id="data">
+
+  <div id="horarios"></div>
+
+  <button id="agendar">Agendar</button>
+
+  <p id="msg"></p>
+
+</section>
+
+<script type="module" src="app.js"></script>
+
+<!-- SERVICE WORKER -->
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+
+</body>
+</html>
